@@ -1,0 +1,11 @@
+*.swp
+*.pyc
+env/
+__pycache__/
+config.yaml
+pyhydroquebec.egg-info/
+dist/
+htmlcov/
+.pytest_cache/
+.tox/
+.coverage*
